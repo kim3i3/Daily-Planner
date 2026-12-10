@@ -41,7 +41,8 @@ Meine Idee: Ein Daily Planner bei dem man sich alles aufschreiben kann was man z
     - andere Termine
   -vorraussichtliche Termine an anderen Tagen eintragen können
 
-| Arten der Einträge| |
+| Arten der Einträge|
+|-----|-----|
 |To Do|Name, Uhrzeit, Priorität, Dauer|
 |Erinnerung|Name, Uhrzeit|
 
