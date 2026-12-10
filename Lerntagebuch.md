@@ -1,6 +1,6 @@
 # Lerntagebuch
 
-## Coaching am 03.12.2026
+# Coaching am 03.12.2026
 ### Planung
 In diesesm Coaching liegt der Fokus darin, eine passende Projektidee zu finden.
 ### Herrausforderung
@@ -15,8 +15,10 @@ Um zu einer Entscheidung zu kommen werde ich die verschiedenen Ideen anhand vers
 ### Ergebnisse
 schlussendlich habe ich mich also für den Dailyplanner etschieden und muss diesen im nächsten Coaching weiterbearbeiten.
 
----
-## Coaching am 10.12.2026
+
+
+
+# Coaching am 10.12.2026
 
 ### Planung
 Eine genaue Beschreibung und Idee von dem Projekt und diese dann überprüfen lassen dass es vom Aufwand und Schwierigkeitsgrad her passt.
@@ -44,20 +46,33 @@ Meine Idee: Ein Daily Planner bei dem man sich alles aufschreiben kann was man z
  - Erinnerungen
 
 #### Was muss ich moch herrausfinden? 
----
-## Coaching am 10.12.2026
+- scanf?
+- 
+
+
+
+
+
+# Coaching am 10.12.2026
 
 ### Planung
 ### Herrausforderung
 ### Lösungsansätze
 ### Ergebnisse
----
-## Coaching am 10.12.2026
+
+
+
+
+
+# Coaching am 10.12.2026
 
 ### Planung
 ### Herrausforderung
 ### Lösungsansätze
 ### Ergebnisse
----
+
+
+
+
 
 
