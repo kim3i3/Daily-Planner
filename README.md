@@ -1,2 +1,1 @@
-# Mandelbrot
-Mandelbort algorythmus
+# Daily Planner
