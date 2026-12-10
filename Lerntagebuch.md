@@ -9,9 +9,55 @@ Meine Idee war anfangs das Mandelbrot Algorythmus. Dieser ist aber etwas kompliz
 Um zu einer Entscheidung zu kommen werde ich die verschiedenen Ideen anhand verschiedener Kriterien vergleichen.
 |Kriterium | Mandelbrot | Stundenplan-Haus | Stundenplan-Tag |
 |------------|------------------|-----------------|--------|
-| Nutzen | sieht cool aus   | Hilfe um Hausarbeit einzuteilen  |
-| Lisa  | 30    | Graz    |
-| Peter | 28    | Dornbirn |
+| Nutzen | sieht cool aus   | Hilfe um Hausarbeit einzuteilen  |Guter Tagesplaner|
+| Punkte | 6  |  5 | 9|
+| Begründung | sieht cool aus, schwer umsetzbar  | Besser umsetzbar wegen optimierung aber nicht so relevant für mich  | Gut umsetzbar und kann es dann als Dailyplanner benutzten
 ### Ergebnisse
+schlussendlich habe ich mich also für den Dailyplanner etschieden und muss diesen im nächsten Coaching weiterbearbeiten.
+
+---
+## Coaching am 10.12.2026
+
+### Planung
+Eine genaue Beschreibung und Idee von dem Projekt und diese dann überprüfen lassen dass es vom Aufwand und Schwierigkeitsgrad her passt.
+### Herrausforderung
+Die Zentralen aufgaben des Daily Planner aufschreiben so, dass sie machbar und gut umsetzbar sind.
+### Lösungsansätze
+  - Brainstorming
+  - Bilder generiern wie es aussehen soll
+  - Not too detailed! Focus on the important!!
+### Ergebnisse
+Meine Idee: Ein Daily Planner bei dem man sich alles aufschreiben kann was man zu tun hat die wichitgkeit und dauer. Auch wenn es kurze Erinnerungen sind wie bestimmte Medikamente nehmen. es soll bestimmte Kriterien geben:
+  - Name der Aufgabe
+  - Zeitaufwand in stunden Format 00:00?
+  - Priorität
+  - berücksitigung der
+    - priorität
+    - pausen
+    - Sperrzeiten
+    - Zieltermine
+    - andere Termine
+  -vorraussichtliche Termine an anderen Tagen eintragen können
+#### Zusätzliche Features (Not Priority)
+ - Schöne Darstellung
+ - Stundenplan importiern (aktualisieren?)
+ - Erinnerungen
+
+#### Was muss ich moch herrausfinden? 
+---
+## Coaching am 10.12.2026
+
+### Planung
+### Herrausforderung
+### Lösungsansätze
+### Ergebnisse
+---
+## Coaching am 10.12.2026
+
+### Planung
+### Herrausforderung
+### Lösungsansätze
+### Ergebnisse
+---
 
 
