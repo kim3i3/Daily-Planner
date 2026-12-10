@@ -41,7 +41,7 @@ Meine Idee: Ein Daily Planner bei dem man sich alles aufschreiben kann was man z
     - andere Termine
   -vorraussichtliche Termine an anderen Tagen eintragen können
 
-| Arten der Einträge|
+| Arten der Einträge| |
 |To Do|Name, Uhrzeit, Priorität, Dauer|
 |Erinnerung|Name, Uhrzeit|
 
@@ -51,8 +51,7 @@ Meine Idee: Ein Daily Planner bei dem man sich alles aufschreiben kann was man z
  - Erinnerungen (wiederholden?, wann wie oft? Uhrzeit?)
 
 #### Was muss ich moch herrausfinden? 
-- scanf?
-- 
+- scanf? Eher nicht Zuerst Beispiel Daten definieren.
 
 
 
