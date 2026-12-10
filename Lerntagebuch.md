@@ -40,10 +40,15 @@ Meine Idee: Ein Daily Planner bei dem man sich alles aufschreiben kann was man z
     - Zieltermine
     - andere Termine
   -vorraussichtliche Termine an anderen Tagen eintragen können
+
+| Arten der Einträge|
+|To Do|Name, Uhrzeit, Priorität, Dauer|
+|Erinnerung|Name, Uhrzeit|
+
 #### Zusätzliche Features (Not Priority)
  - Schöne Darstellung
  - Stundenplan importiern (aktualisieren?)
- - Erinnerungen
+ - Erinnerungen (wiederholden?, wann wie oft? Uhrzeit?)
 
 #### Was muss ich moch herrausfinden? 
 - scanf?
